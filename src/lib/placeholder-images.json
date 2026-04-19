@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-landing",
+      "description": "A confident woman smiling, representing empowerment.",
+      "imageUrl": "https://picsum.photos/seed/women-empowerment/1200/800",
+      "imageHint": "confident woman"
+    }
+  ]
+}

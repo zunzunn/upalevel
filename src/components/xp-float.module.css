@@ -1,0 +1,14 @@
+.float {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Cabinet Grotesk', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--accent-light);
+  text-shadow: 0 0 20px var(--xp-glow), 0 0 40px var(--xp-glow);
+  pointer-events: none;
+  z-index: 9999;
+  white-space: nowrap;
+}
